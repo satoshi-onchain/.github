@@ -23,11 +23,17 @@ re-derivable from the chain itself: a synced Bitcoin Core node, or the public
 
 ## The line we do not cross
 
-No genesis-era or Patoshi key has produced a verifying signature — only that would
-upgrade Tier B from *attributable* to *proven*. Every public "I am Satoshi" claim
-(including the one rejected in *COPA v Wright* [2024] EWHC 1198 (Ch), ¶7.2) fails exactly this test.
-Most of that ≈1.13M BTC has not moved since it was mined. The keys have signed nothing since, and
-nothing here can make them.
+No key of the genesis block, and no key of a block that both deployed Patoshi classifications label
+Patoshi, has produced a verifying signature — only such a signature would upgrade Tier B from
+*attributable* to *proven*. Every public "I am Satoshi" claim (including the one rejected in
+*COPA v Wright* [2024] EWHC 1198 (Ch), ¶7.2) fails exactly this test. Most of that ≈1.13M BTC has not
+moved since it was mined, and nothing here can make its keys sign.
+
+*Corrected 20 Nov 2026.* This section previously said that no genesis-era or Patoshi key had produced a
+verifying signature. The keys of 145 coinbases from blocks 14,083 to 33,935 (May 2009 to January 2010)
+signed one text published on 25 May 2020, and all 145 signatures verify. Two of those blocks are Patoshi
+under the satoshi-onchain classification and one under the btc-rpc-explorer list; none under both. The
+check is `verify/signed_message_2020.py` in the main repository.
 
 Everything here is graded **[statistical], not [cryptographic]**.
 

@@ -24,7 +24,8 @@ kept apart:
 | **C · Attested** | Block 170, Satoshi → Hal Finney. | On-chain certain that the spend happened; the attribution rests on B plus Finney's account |
 
 A contribution that moves a claim up a tier needs the evidence for that tier. Nothing here is
-**[cryptographic]** unless a key has produced a verifying signature, and none has.
+**[cryptographic]** unless a key has produced a verifying signature, and no key of the genesis block,
+and no key of a block that both deployed Patoshi classifications label Patoshi, has.
 
 ## Reporting issues and asking questions
 

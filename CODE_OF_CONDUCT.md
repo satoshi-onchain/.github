@@ -36,8 +36,8 @@ figure does not re-derive, or that a grade is too strong, is the most useful con
 make.
 
 Two things are out of place here. The first is identity claims: this project grades everything
-**[statistical], not [cryptographic]**, and no genesis-era or Patoshi key has produced a
-verifying signature. Asserting that someone is or is not Satoshi, in either direction, is not
+**[statistical], not [cryptographic]**, and no key of the genesis block, and no key of a block that
+both deployed Patoshi classifications label Patoshi, has produced a verifying signature. Asserting that someone is or is not Satoshi, in either direction, is not
 evidence and is not treated as such. The second is speculation about the identity of living
 people. Neither belongs in the issue tracker.
 

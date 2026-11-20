@@ -38,8 +38,8 @@ and not defects.** The organization says so at the top of its profile and in eve
 emits. What *would* be a defect is a figure that does not re-derive, or a sentence that grades that
 fingerprint above what it can carry.
 
-Likewise, no genesis-era or Patoshi key has produced a verifying signature. That is a stated
-finding, not an omission.
+Likewise, no key of the genesis block, and no key of a block that both deployed Patoshi classifications
+label Patoshi, has produced a verifying signature. That is a stated finding, not an omission.
 
 ## How to report
 
